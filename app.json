@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "property-rental-app",
-    "slug": "property-rental-app",
+    "name": "rentspace24",
+    "slug": "rentspace24",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,14 +16,14 @@
     ],
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.henriquemod.propertyrentalapp"
+      "bundleIdentifier": "com.phathuynh.rentspace24"
     },
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.henriquemod.propertyrentalapp"
+      "package": "com.phathuynh.rentspace24"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -33,6 +33,6 @@
         "projectId": "7899179d-d47d-4274-86e6-7fa61828b551"
       }
     },
-    "owner": "henriquemod"
+    "owner": "phathuynh"
   }
 }
